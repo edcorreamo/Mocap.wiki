@@ -12,3 +12,4 @@
 ## Diagrama de bloques general
 
 ![](imagenes/diagrama%20de%20bloques.png "width=100")
+https://github.com/edcorreamo/Mocap/blob/main/imagenes/diagrama%20de%20bloques.png
