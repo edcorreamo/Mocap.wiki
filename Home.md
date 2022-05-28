@@ -10,7 +10,8 @@ La captura de movimiento es el proceso por el que los movimientos físicos de lo
 ![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/mocap%201%20Ejemplo.jpg)
 [2]
 
-![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/mocap%202%20Ejemplo.png) [3]
+![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/mocap%202%20Ejemplo.png) 
+[3]
 
 Nuestro proyecto de traje de captura de movimiento pretende ser usado para la industria de los videojuegos, sobre todo par a desarrolladoras independiente que desee incrementar sus capacidades en creación de animaciones en 3D.
 
