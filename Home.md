@@ -1,7 +1,9 @@
-# Mocap
-traje de captura de movimiento 
+# Mocap Suiit (traje de captura de movimiento)
+
 
 Los trajes de captura de movimiento son ampliamente usados en la industria de los videojuegos y de animaciones en 3D en el cine y en televisión.
+
+La captura de movimiento es el proceso por el que los movimientos físicos de los actores se capturan con el fin de recrearlos después en modelos de personajes digitales. Esto permite a los actores proporcionar un movimiento realista a criaturas fantásticas generadas por ordenador, insuflándoles vida.[1]
 
 Nuestro proyecto de traje de captura de movimiento pretende ser usado para la industria de los videojuegos, sobre todo par a desarrolladoras independiente que desee incrementar sus capacidades en creación de animaciones en 3D.
 
@@ -14,3 +16,7 @@ Nuestro proyecto de traje de captura de movimiento pretende ser usado para la in
 -	Articulación de diferentes giroscopios, para obtener una aproximación espacio temporal de las extremidades a capturar (Mínimo 1 extremidad).
 -	Envío de información de forma inalámbrica para el respectivo análisis de información.
 -	Uso de datos para obtener una captura más realista en software de diseño de videojuegos cómo Blender, Unity, Unreal engine o processing.
+
+## Referencias:
+
+[1] Autodesk.es. 2022. Mocap Software | Motion Capture | Tecnología Mocap | Autodesk. [online] Available at: <https://www.autodesk.es/solutions/motion-capture> [Accessed 28 May 2022].
