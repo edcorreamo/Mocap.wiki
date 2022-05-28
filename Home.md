@@ -1,4 +1,4 @@
-# Mocap Suiit (traje de captura de movimiento)
+# Mocap Suit (traje de captura de movimiento)
 
 
 Los trajes de captura de movimiento son ampliamente usados en la industria de los videojuegos y de animaciones en 3D en el cine y en televisión.
@@ -7,7 +7,7 @@ La captura de movimiento es el proceso por el que los movimientos físicos de lo
 
 ### Algunos ejemplos:
 
-https://github.com/edcorreamo/Mocap/blob/main/imagenes/mocap%201%20Ejemplo.jpg
+![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/mocap%201%20Ejemplo.jpg)
 
 Nuestro proyecto de traje de captura de movimiento pretende ser usado para la industria de los videojuegos, sobre todo par a desarrolladoras independiente que desee incrementar sus capacidades en creación de animaciones en 3D.
 
