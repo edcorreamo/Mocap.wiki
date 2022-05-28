@@ -57,12 +57,16 @@ La tensión de caida de un diodo esta dado por 0.7V y la corriente en el led es 
 ### ESP32-WROOM
 ![](https://github.com/edcorreamo/Mocap/blob/main/imagenes/esp32-wroom-pinout.png)
 
+
+
 Para el desarrollo de este proyecto se hizo uso de un Soc ESP32-WROOM, debido a que representa una solucion ideal para suplir las necesidades de este proyecto. El Soc ESP32-WROOM entre otras cosas, posee un chip capaz de controlar multiplez sensores a la vez por medio de software y ademas cuenta tanto con modulo bluetooth como WIFI integrados, perimitiendo de esta manera la conxion inalambrica con otros dispositivos sin necesidad de un modulo complementario. 
 
 Ahora, el proyecto se realizo teniendo en cuenta las condiciones de operacion y las limitaciones del ESP32-WROOM, este dispositivo debe ser alimentado idealmente con un voltaje de 3,3V o como maximo con un voltaje de 3,6V y puede entregar por sus pines de salida una corriente maxima de 1200mA. Ahora con respecto a sus diferesntes pines, la imagen anterior ilustra cada uno d ellos y sus particularidades.    
 
-## MPU
+### MPU6050
+![](https://github.com/edcorreamo/Mocap/blob/main/imagenes/Ejes%20MPU6050.jpg)
 
+El MPU6050 es un sensor de movimiento, el cual cuenta tanto con un giroscopio como acelerómetro que le permite realizar mediciones muy precisas en 3 ejes (x,y,z).  Además,   este sensor cuenta con un conversor ADC de 16 bits, el cual convierte los datos censados por el módulo a un dominio digital, y realiza una comunicación I2C con el dispositivo de control.  También es necesario mencionar que este dispositivo cuenta con solo 2 diferentes direcciones I2C, 0x68 y 0x69, las cuales cambiarán dependiendo si el pin A0 del módulo está conectado a tierra o Vcc.  Por último, para un correcto uso de este módulo se tienen en cuenta las condiciones de operación proporcionadas por el datasheet del módulo, el cual indica que necesita un voltaje de entrada en el rango de  2,37 y 3,46 V de entrada y una corriente de entrada de al menos 3,9 mA. 
 
 
 
