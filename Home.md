@@ -7,6 +7,7 @@ La captura de movimiento es el proceso por el que los movimientos físicos de lo
 
 ### Algunos ejemplos:
 
+https://github.com/edcorreamo/Mocap/blob/main/imagenes/mocap%201%20Ejemplo.jpg
 
 Nuestro proyecto de traje de captura de movimiento pretende ser usado para la industria de los videojuegos, sobre todo par a desarrolladoras independiente que desee incrementar sus capacidades en creación de animaciones en 3D.
 
@@ -21,5 +22,7 @@ Nuestro proyecto de traje de captura de movimiento pretende ser usado para la in
 -	Uso de datos para obtener una captura más realista en software de diseño de videojuegos cómo Blender, Unity, Unreal engine o processing.
 
 ## Referencias:
+
+
 
 [1] Autodesk.es. 2022. Mocap Software | Motion Capture | Tecnología Mocap | Autodesk. [online] Available at: <https://www.autodesk.es/solutions/motion-capture> [Accessed 28 May 2022].
