@@ -5,6 +5,9 @@ Los trajes de captura de movimiento son ampliamente usados en la industria de lo
 
 La captura de movimiento es el proceso por el que los movimientos físicos de los actores se capturan con el fin de recrearlos después en modelos de personajes digitales. Esto permite a los actores proporcionar un movimiento realista a criaturas fantásticas generadas por ordenador, insuflándoles vida.[1]
 
+### Algunos ejemplos:
+
+
 Nuestro proyecto de traje de captura de movimiento pretende ser usado para la industria de los videojuegos, sobre todo par a desarrolladoras independiente que desee incrementar sus capacidades en creación de animaciones en 3D.
 
 ## Objetivos
