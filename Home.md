@@ -5,7 +5,7 @@
 *Video Link*
 https://www.youtube.com/watch?v=jim_H3rDo_s 
 
-![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/video.png)
+![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/video.PNG)
 
 
 Los trajes de captura de movimiento son ampliamente usados en la industria de los videojuegos y de animaciones en 3D en el cine y en televisión.
