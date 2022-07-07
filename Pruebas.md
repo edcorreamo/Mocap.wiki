@@ -31,3 +31,9 @@ Como se puede observar, los datos mostrados en la imagen anterior correnpodiente
 
 
 ![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/bl_prueba.jpg)
+
+
+
+*Video Link* 
+
+https://www.youtube.com/watch?v=ZdM53dajeTk
