@@ -2,6 +2,10 @@
 
 ![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/N.png)
 
+*Video Link*
+https://www.youtube.com/watch?v=jim_H3rDo_s 
+
+
 Los trajes de captura de movimiento son ampliamente usados en la industria de los videojuegos y de animaciones en 3D en el cine y en televisión.
 
 La captura de movimiento es el proceso por el que los movimientos físicos de los actores se capturan con el fin de recrearlos después en modelos de personajes digitales. Esto permite a los actores proporcionar un movimiento realista a criaturas fantásticas generadas por ordenador, insuflándoles vida.[1]
