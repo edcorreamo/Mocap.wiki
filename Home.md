@@ -38,3 +38,5 @@ Nuestro proyecto de traje de captura de movimiento pretende ser usado para la in
 [3] https://www.researchgate.net/profile/Jacek-Hordyj/publication/283152771/figure/fig1/AS:669997391159296@1536751234023/Actor-wearing-suit-adjusted-for-optical-motion-capture-on-the-left-Virtual-model.png
 
 [4] https://datasheetspdf.com/pdf-file/61963/NationalSemiconductor/LM2596/1
+
+[5] https://github.com/edcorreamo/Mocap/tree/main/Datasheets
