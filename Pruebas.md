@@ -32,7 +32,7 @@ Como se puede observar, los datos mostrados en la imagen anterior correnpodiente
 
 ![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/bl_prueba.jpg)
 
-
+![image](https://github.com/edcorreamo/Mocap/blob/main/imagenes/placa.PNG)
 
 *Video Link* 
 
